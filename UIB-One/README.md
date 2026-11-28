@@ -75,3 +75,23 @@ Tekan `w` untuk Web, atau gunakan `a` untuk Android jika emulator tersedia.
 ### Flutter / Dart
 
 Lihat [`flutter_app/README.md`](./flutter_app/README.md) untuk persyaratan SDK dan langkah menjalankan prototype Flutter.
+
+
+### Jika mendapat error "disabled"
+```powershell
+npm : File C:\Program Files\nodejs\npm.ps1 cannot be loaded because running scripts is disabled on this system.
+```
+
+Cara Fix:
+1. Buka aplikasi powershell (tidak perlu run as administrator, cukup buka seperti biasa)
+2. Jalankan perintah berikut:
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
+3. Jika muncul pertanyaan konfirmasi (Do you want to change the execution policy?), ketik Y lalu tekan Enter.
+4. Tutup terminal lama (termasuk terminal di VS Code), buka kembali, dan coba jalankan 
+```powershell
+npm -v 
+```
+untuk memastikan error sudah hilang.
+
