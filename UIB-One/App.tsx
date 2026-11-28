@@ -136,7 +136,7 @@ function localDateKey(date: Date): string {
 const translations: Record<Language, Record<string, string>> = {
   id: {
     settings: 'Pengaturan', language: 'Bahasa', profile: 'Profil',
-    login: 'Masuk ke UIB-One', studentId: 'NIM / ID Mahasiswa',
+    login: 'Masuk ke UIB-One', studentId: 'NPM / ID Mahasiswa',
     password: 'Kata Sandi', home: 'Beranda', chat: 'Chat',
     reminders: 'Pengingat',
     payment: 'Pembayaran', link: 'Link', agenda: 'Agenda Akademik',
@@ -1011,10 +1011,10 @@ export default function App() {
           <Pressable style={styles.profilePopup} onPress={() => undefined}>
             <View style={styles.profileHeader}>
               <View style={styles.profileLargeAvatar}>
-                <Text style={styles.profileLargeAvatarText}>JH</Text>
+                <Text style={styles.profileLargeAvatarText}>U</Text>
               </View>
               <View style={styles.profileNameWrap}>
-                <Text style={styles.profileName}>Jefri Handika</Text>
+                <Text style={styles.profileName}>USER</Text>
                 <Text style={styles.profileRole}>{t('studentRole')}</Text>
               </View>
             </View>
@@ -1032,7 +1032,7 @@ export default function App() {
             </View>
             <View style={styles.profileInfoRow}>
               <Text style={styles.profileInfoLabel}>{t('email')}</Text>
-              <Text style={styles.profileInfoValue}>jefri@uib.ac.id</Text>
+              <Text style={styles.profileInfoValue}>user@uib.edu</Text>
             </View>
             <Pressable
               style={styles.profileLogoutButton}
@@ -1305,7 +1305,7 @@ function Dashboard({
       <View style={styles.headerRow}>
         <View>
           <Text style={styles.greeting}>{greeting},</Text>
-          <Text style={styles.studentName}>Jefri Handika 👋</Text>
+          <Text style={styles.studentName}>User 👋</Text>
           <Text style={styles.demoModeText}>{dashboardText.demoMode}</Text>
         </View>
         <View style={styles.profileActions}>
@@ -1313,7 +1313,7 @@ function Dashboard({
             <Text style={styles.settingsButtonText}>⚙</Text>
           </Pressable>
           <Pressable style={styles.avatar} onPress={onOpenProfile}>
-            <Text style={styles.avatarText}>JH</Text>
+            <Text style={styles.avatarText}>U</Text>
           </Pressable>
         </View>
       </View>
